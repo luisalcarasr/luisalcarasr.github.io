@@ -1,6 +1,6 @@
 # luisalcaras.github.io
 
-Personal portfolio website with a terminal/TUI aesthetic, built with [Astro](https://astro.build). Keyboard-first navigation, vim keybindings, and a typing animation that cycles through things I have shipped over the years.
+Personal portfolio website with a clean editorial interface, built with [Astro](https://astro.build). It brings together profile information, education, work experience, interests, and social links.
 
 **Live site:** [luisalcarasr.github.io](https://luisalcarasr.github.io)
 
@@ -8,12 +8,13 @@ Personal portfolio website with a terminal/TUI aesthetic, built with [Astro](htt
 
 | Layer | Technology |
 |---|---|
-| Framework | [Astro](https://astro.build) 4 (static output) |
+| Framework | [Astro](https://astro.build) 7 (static output) |
 | Language | TypeScript |
-| Styling | Scoped CSS + CSS variables (GitHub Dark Colorblind theme) |
+| UI | [React](https://react.dev) islands + [HeroUI](https://www.heroui.com/) |
+| Styling | [Tailwind CSS](https://tailwindcss.com/) 4 + scoped CSS variables |
 | Typography | [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono) |
 | Runtime | Node.js 22 |
-| Package manager | pnpm 11 |
+| Package manager | pnpm 12 |
 | Hosting | GitHub Pages |
 | CI/CD | GitHub Actions |
 
@@ -25,18 +26,6 @@ pnpm dev        # http://localhost:4321
 pnpm build      # static output → dist/
 pnpm preview    # serve dist/ locally
 ```
-
-## Keyboard navigation
-
-The site is designed to be used without a mouse.
-
-| Key | Action |
-|---|---|
-| `h` / `l` | Switch tabs |
-| `j` / `k` | Move between entries |
-| `gg` | Jump to first entry |
-| `G` | Jump to last entry |
-| `Tab` | Navigate social links |
 
 ## Deployment
 
